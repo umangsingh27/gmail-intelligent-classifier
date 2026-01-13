@@ -38,6 +38,7 @@ env/
 # Sensitive Files
 credentials.json
 token.pickle
+token.json
 .env
 
 # Database
